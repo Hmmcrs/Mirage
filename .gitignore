@@ -4,5 +4,3 @@ target/
 .classpath
 .project
 .settings/
-.agents/
-.codex/
