@@ -1,6 +1,6 @@
 # Mirage
 
-Paper 1.21.11 plugin that selectively masks configured underground blocks and entities per player.
+Visual anti-ESP plugin for Paper 1.21.11 that selectively masks configured underground blocks and entities per player.
 
 ## Scope
 
