@@ -1,0 +1,69 @@
+# List the worlds where masking is enabled. An empty list enables every world.
+worlds:
+  enabled:
+    - world
+
+settings:
+  # Blocks and entities are shown when a player is within this distance underground.
+  reveal-distance: 10.0
+  # Maximum distance to search for a nearby block to use as a visual mask.
+  search-radius: 12
+  require-solid-mask: true
+  rescan-radius-chunks: 2
+  rescan-interval-ticks: 40
+  debug: false
+
+# Exact material names. Use this for individual blocks that do not fit a pattern.
+hidden-materials:
+  - CHEST
+  - TRAPPED_CHEST
+  - ENDER_CHEST
+  - BARREL
+  - SPAWNER
+  - HOPPER
+  - ANCIENT_DEBRIS
+  - NETHER_QUARTZ_ORE
+  - BUDDING_AMETHYST
+  - BEACON
+
+# '*' matches any part of a material name. Patterns only match blocks.
+# Remove patterns you do not want to mask; no need to list every wood or colour variant.
+hidden-material-patterns:
+  - '*_SHULKER_BOX'
+  - '*_CARPET'
+  - '*_BED'
+  - '*_BANNER'
+  - '*_SIGN'
+  - '*_HANGING_SIGN'
+  - '*_TRAPDOOR'
+  - '*_DOOR'
+  - '*_BUTTON'
+  - '*_PRESSURE_PLATE'
+  - '*_FENCE'
+  - '*_FENCE_GATE'
+  - '*_SLAB'
+  - '*_STAIRS'
+  - '*_WALL'
+  - '*_GLASS'
+  - '*_GLASS_PANE'
+  - '*_PLANKS'
+  - '*_LOG'
+  - '*_WOOD'
+  - 'STRIPPED_*'
+  - '*_STEM'
+  - '*_HYPHAE'
+
+# Exact entity type names.
+hidden-entities:
+  - VILLAGER
+  - WANDERING_TRADER
+  - ENDER_DRAGON
+  - WITHER
+  - BREEZE
+  - ITEM_FRAME
+  - GLOW_ITEM_FRAME
+
+# '*' also works for entity types.
+hidden-entity-patterns:
+  - '*_BOAT'
+  - '*_MINECART'
