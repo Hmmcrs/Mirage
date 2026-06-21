@@ -42,4 +42,4 @@ Mirage will warn you during startup if a name is invalid or a pattern doesn't ma
 * `/mirage stats` — show masking statistics.
 * `/mirage stats reset` — reset masking statistics.
 
-All commands require `mirage.admin` (operators have it by default).
+All commands require `mirage.admin` (operators have it by default)
