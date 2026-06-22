@@ -28,7 +28,7 @@ The built JAR will be written to `target/`.
 
 ## Configuration
 
-Mirage generates a configuration file on first startup. From there you can choose which worlds are affected, which materials and entities are hidden, which wildcard patterns are used, and refresh limits.
+Mirage generates a configuration file on first startup. From there you can choose which worlds are affected, which materials and entities are hidden, which wildcard patterns are used, and refresh limits
 
 The default configuration can be found at `src/main/resources/config.yml`.
 
